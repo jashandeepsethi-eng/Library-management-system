@@ -1,0 +1,62 @@
+[
+    {
+        "student_id": "S101",
+        "name": "Jashandeep Singh Sethi",
+        "semester": "Semester 5",
+        "branch": "CSE"
+    },
+    {
+        "student_id": "S102",
+        "name": "Yash Kumar",
+        "semester": "Semester 5",
+        "branch": "CSE"
+    },
+    {
+        "student_id": "S103",
+        "name": "Uditya Som",
+        "semester": "Semester 5",
+        "branch": "ECE"
+    },
+    {
+        "student_id": "S104",
+        "name": "Arnav Jamwal",
+        "semester": "Semester 5",
+        "branch": "ME"
+    },
+    {
+        "student_id": "S105",
+        "name": "jatin Bhandari",
+        "semester": "Semester 3",
+        "branch": "CE"
+    },
+    {
+        "student_id": "S106",
+        "name": "Naman Pandey",
+        "semester": "Semester 3",
+        "branch": "AIML"
+    },
+    {
+        "student_id": "S107",
+        "name": "Ananya Verma",
+        "semester": "Semester 5",
+        "branch": "ECE"
+    },
+    {
+        "student_id": "S108",
+        "name": "Purvi Chauhan",
+        "semester": "Semester 1",
+        "branch": "ME"
+    },
+    {
+        "student_id": "S109",
+        "name": "Simran Kaur",
+        "semester": "Semester 3",
+        "branch": "IT"
+    },
+    {
+        "student_id": "S110",
+        "name": "Naitik Gupta",
+        "semester": "Semester 5",
+        "branch": "CSE"
+    }
+]

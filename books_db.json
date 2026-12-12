@@ -1,0 +1,542 @@
+[
+    {
+        "book_id": "1001",
+        "title": "Introduction to Python Programming",
+        "author": "Yashavant Kanetkar",
+        "category": "Computer Science",
+        "year": 2021,
+        "rating": 4.5,
+        "is_available": true
+    },
+    {
+        "book_id": "1002",
+        "title": "A Brief History of Time",
+        "author": "Stephen Hawking",
+        "category": "Physics",
+        "year": 1988,
+        "rating": 4.9,
+        "is_available": true
+    },
+    {
+        "book_id": "1003",
+        "title": "Data Structures and Algorithms",
+        "author": "Aditya Kanetkar",
+        "category": "Computer Science",
+        "year": 2023,
+        "rating": 4.8,
+        "is_available": true
+    },
+    {
+        "book_id": "1004",
+        "title": "Quantum Mechanics Concepts",
+        "author": "Stephen Hawking",
+        "category": "Physics",
+        "year": 2015,
+        "rating": 4.2,
+        "is_available": true
+    },
+    {
+        "book_id": "1005",
+        "title": "Clean Code Architecture",
+        "author": "Robert C. Martin",
+        "category": "Software Engineering",
+        "year": 2008,
+        "rating": 4.7,
+        "is_available": true
+    },
+    {
+        "book_id": "1006",
+        "title": "The Pragmatic Programmer",
+        "author": "Andrew Hunt",
+        "category": "Software Engineering",
+        "year": 1999,
+        "rating": 4.8,
+        "is_available": true
+    },
+    {
+        "book_id": "1007",
+        "title": "Principles of Electrodynamics",
+        "author": "Melvin Schwartz",
+        "category": "Physics",
+        "year": 1987,
+        "rating": 4.4,
+        "is_available": true
+    },
+    {
+        "book_id": "1008",
+        "title": "Introduction to Algorithms",
+        "author": "Thomas H. Cormen",
+        "category": "Computer Science",
+        "year": 2009,
+        "rating": 4.9,
+        "is_available": true
+    },
+    {
+        "book_id": "1009",
+        "title": "Design Patterns",
+        "author": "Erich Gamma",
+        "category": "Software Engineering",
+        "year": 1994,
+        "rating": 4.6,
+        "is_available": true
+    },
+    {
+        "book_id": "1010",
+        "title": "Artificial Intelligence: A Modern Approach",
+        "author": "Stuart Russell",
+        "category": "Computer Science",
+        "year": 2010,
+        "rating": 4.7,
+        "is_available": true
+    },
+    {
+        "book_id": "1011",
+        "title": "Compilers: Principles, Techniques, and Tools",
+        "author": "Alfred Aho",
+        "category": "Computer Science",
+        "year": 2006,
+        "rating": 4.5,
+        "is_available": true
+    },
+    {
+        "book_id": "1012",
+        "title": "Computer Networking",
+        "author": "James Kurose",
+        "category": "Computer Science",
+        "year": 2016,
+        "rating": 4.4,
+        "is_available": true
+    },
+    {
+        "book_id": "1013",
+        "title": "Operating System Concepts",
+        "author": "Abraham Silberschatz",
+        "category": "Computer Science",
+        "year": 2018,
+        "rating": 4.6,
+        "is_available": true
+    },
+    {
+        "book_id": "1014",
+        "title": "Database System Concepts",
+        "author": "Abraham Silberschatz",
+        "category": "Computer Science",
+        "year": 2019,
+        "rating": 4.3,
+        "is_available": true
+    },
+    {
+        "book_id": "1015",
+        "title": "The C Programming Language",
+        "author": "Brian Kernighan",
+        "category": "Computer Science",
+        "year": 1988,
+        "rating": 4.9,
+        "is_available": true
+    },
+    {
+        "book_id": "1016",
+        "title": "Let Us C",
+        "author": "Yashavant Kanetkar",
+        "category": "Computer Science",
+        "year": 2020,
+        "rating": 4.2,
+        "is_available": true
+    },
+    {
+        "book_id": "1017",
+        "title": "Head First Java",
+        "author": "Kathy Sierra",
+        "category": "Computer Science",
+        "year": 2003,
+        "rating": 4.5,
+        "is_available": true
+    },
+    {
+        "book_id": "1018",
+        "title": "Effective Java",
+        "author": "Joshua Bloch",
+        "category": "Software Engineering",
+        "year": 2018,
+        "rating": 4.8,
+        "is_available": true
+    },
+    {
+        "book_id": "1019",
+        "title": "Refactoring",
+        "author": "Martin Fowler",
+        "category": "Software Engineering",
+        "year": 2018,
+        "rating": 4.7,
+        "is_available": true
+    },
+    {
+        "book_id": "1020",
+        "title": "Code Complete",
+        "author": "Steve McConnell",
+        "category": "Software Engineering",
+        "year": 2004,
+        "rating": 4.6,
+        "is_available": true
+    },
+    {
+        "book_id": "1021",
+        "title": "The Mythical Man-Month",
+        "author": "Fred Brooks",
+        "category": "Software Engineering",
+        "year": 1975,
+        "rating": 4.5,
+        "is_available": true
+    },
+    {
+        "book_id": "1022",
+        "title": "You Don't Know JS",
+        "author": "Kyle Simpson",
+        "category": "Computer Science",
+        "year": 2015,
+        "rating": 4.6,
+        "is_available": true
+    },
+    {
+        "book_id": "1023",
+        "title": "JavaScript: The Good Parts",
+        "author": "Douglas Crockford",
+        "category": "Computer Science",
+        "year": 2008,
+        "rating": 4.3,
+        "is_available": true
+    },
+    {
+        "book_id": "1024",
+        "title": "Learning Python",
+        "author": "Mark Lutz",
+        "category": "Computer Science",
+        "year": 2013,
+        "rating": 4.4,
+        "is_available": true
+    },
+    {
+        "book_id": "1025",
+        "title": "Python Crash Course",
+        "author": "Eric Matthes",
+        "category": "Computer Science",
+        "year": 2019,
+        "rating": 4.7,
+        "is_available": true
+    },
+    {
+        "book_id": "1026",
+        "title": "Fluent Python",
+        "author": "Luciano Ramalho",
+        "category": "Computer Science",
+        "year": 2015,
+        "rating": 4.8,
+        "is_available": true
+    },
+    {
+        "book_id": "1027",
+        "title": "Deep Learning",
+        "author": "Ian Goodfellow",
+        "category": "Computer Science",
+        "year": 2016,
+        "rating": 4.7,
+        "is_available": true
+    },
+    {
+        "book_id": "1028",
+        "title": "Pattern Recognition",
+        "author": "Christopher Bishop",
+        "category": "Computer Science",
+        "year": 2006,
+        "rating": 4.6,
+        "is_available": true
+    },
+    {
+        "book_id": "1029",
+        "title": "Hands-On Machine Learning",
+        "author": "Aurelien Geron",
+        "category": "Computer Science",
+        "year": 2019,
+        "rating": 4.8,
+        "is_available": true
+    },
+    {
+        "book_id": "1030",
+        "title": "The Lean Startup",
+        "author": "Eric Ries",
+        "category": "Management",
+        "year": 2011,
+        "rating": 4.5,
+        "is_available": true
+    },
+    {
+        "book_id": "1031",
+        "title": "Zero to One",
+        "author": "Peter Thiel",
+        "category": "Management",
+        "year": 2014,
+        "rating": 4.4,
+        "is_available": true
+    },
+    {
+        "book_id": "1032",
+        "title": "The Innovator's Dilemma",
+        "author": "Clayton Christensen",
+        "category": "Management",
+        "year": 1997,
+        "rating": 4.3,
+        "is_available": true
+    },
+    {
+        "book_id": "1033",
+        "title": "High Output Management",
+        "author": "Andrew Grove",
+        "category": "Management",
+        "year": 1983,
+        "rating": 4.7,
+        "is_available": true
+    },
+    {
+        "book_id": "1034",
+        "title": "Measure What Matters",
+        "author": "John Doerr",
+        "category": "Management",
+        "year": 2018,
+        "rating": 4.2,
+        "is_available": true
+    },
+    {
+        "book_id": "1035",
+        "title": "Calculus Volume 1",
+        "author": "Gilbert Strang",
+        "category": "Mathematics",
+        "year": 2016,
+        "rating": 4.5,
+        "is_available": true
+    },
+    {
+        "book_id": "1036",
+        "title": "Linear Algebra Done Right",
+        "author": "Sheldon Axler",
+        "category": "Mathematics",
+        "year": 2015,
+        "rating": 4.7,
+        "is_available": true
+    },
+    {
+        "book_id": "1037",
+        "title": "Introduction to Probability",
+        "author": "Joseph Blitzstein",
+        "category": "Mathematics",
+        "year": 2014,
+        "rating": 4.6,
+        "is_available": true
+    },
+    {
+        "book_id": "1038",
+        "title": "Discrete Mathematics",
+        "author": "Kenneth Rosen",
+        "category": "Mathematics",
+        "year": 2011,
+        "rating": 4.4,
+        "is_available": true
+    },
+    {
+        "book_id": "1039",
+        "title": "Thomas' Calculus",
+        "author": "George Thomas",
+        "category": "Mathematics",
+        "year": 2018,
+        "rating": 4.5,
+        "is_available": true
+    },
+    {
+        "book_id": "1040",
+        "title": "Feynman Lectures on Physics",
+        "author": "Richard Feynman",
+        "category": "Physics",
+        "year": 1963,
+        "rating": 4.9,
+        "is_available": true
+    },
+    {
+        "book_id": "1041",
+        "title": "The Elegant Universe",
+        "author": "Brian Greene",
+        "category": "Physics",
+        "year": 1999,
+        "rating": 4.6,
+        "is_available": true
+    },
+    {
+        "book_id": "1042",
+        "title": "Cosmos",
+        "author": "Carl Sagan",
+        "category": "Physics",
+        "year": 1980,
+        "rating": 4.8,
+        "is_available": true
+    },
+    {
+        "book_id": "1043",
+        "title": "Astrophysics for People in a Hurry",
+        "author": "Neil deGrasse Tyson",
+        "category": "Physics",
+        "year": 2017,
+        "rating": 4.5,
+        "is_available": true
+    },
+    {
+        "book_id": "1044",
+        "title": "Concepts of Physics Vol 1",
+        "author": "H.C. Verma",
+        "category": "Physics",
+        "year": 1992,
+        "rating": 4.8,
+        "is_available": true
+    },
+    {
+        "book_id": "1045",
+        "title": "Concepts of Physics Vol 2",
+        "author": "H.C. Verma",
+        "category": "Physics",
+        "year": 1993,
+        "rating": 4.7,
+        "is_available": true
+    },
+    {
+        "book_id": "1046",
+        "title": "Fundamentals of Physics",
+        "author": "David Halliday",
+        "category": "Physics",
+        "year": 2013,
+        "rating": 4.4,
+        "is_available": true
+    },
+    {
+        "book_id": "1047",
+        "title": "University Physics",
+        "author": "Hugh Young",
+        "category": "Physics",
+        "year": 2015,
+        "rating": 4.5,
+        "is_available": true
+    },
+    {
+        "book_id": "1048",
+        "title": "Classical Mechanics",
+        "author": "Herbert Goldstein",
+        "category": "Physics",
+        "year": 2001,
+        "rating": 4.6,
+        "is_available": true
+    },
+    {
+        "book_id": "1049",
+        "title": "Introduction to Quantum Mechanics",
+        "author": "David Griffiths",
+        "category": "Physics",
+        "year": 2018,
+        "rating": 4.8,
+        "is_available": true
+    },
+    {
+        "book_id": "1050",
+        "title": "Introduction to Electrodynamics",
+        "author": "David Griffiths",
+        "category": "Physics",
+        "year": 2017,
+        "rating": 4.7,
+        "is_available": true
+    },
+    {
+        "book_id": "1051",
+        "title": "Thermal Physics",
+        "author": "Daniel Schroeder",
+        "category": "Physics",
+        "year": 1999,
+        "rating": 4.3,
+        "is_available": true
+    },
+    {
+        "book_id": "1052",
+        "title": "Solid State Physics",
+        "author": "Neil Ashcroft",
+        "category": "Physics",
+        "year": 1976,
+        "rating": 4.4,
+        "is_available": true
+    },
+    {
+        "book_id": "1053",
+        "title": "Modern Fiction Writing",
+        "author": "John Steinbeck",
+        "category": "Literature",
+        "year": 1950,
+        "rating": 4.5,
+        "is_available": true
+    },
+    {
+        "book_id": "1054",
+        "title": "The Great Gatsby",
+        "author": "F. Scott Fitzgerald",
+        "category": "Literature",
+        "year": 1925,
+        "rating": 4.6,
+        "is_available": true
+    },
+    {
+        "book_id": "1055",
+        "title": "To Kill a Mockingbird",
+        "author": "Harper Lee",
+        "category": "Literature",
+        "year": 1960,
+        "rating": 4.8,
+        "is_available": true
+    },
+    {
+        "book_id": "1056",
+        "title": "1984",
+        "author": "George Orwell",
+        "category": "Literature",
+        "year": 1949,
+        "rating": 4.7,
+        "is_available": true
+    },
+    {
+        "book_id": "1057",
+        "title": "Brave New World",
+        "author": "Aldous Huxley",
+        "category": "Literature",
+        "year": 1932,
+        "rating": 4.4,
+        "is_available": true
+    },
+    {
+        "book_id": "1058",
+        "title": "Animal Farm",
+        "author": "George Orwell",
+        "category": "Literature",
+        "year": 1945,
+        "rating": 4.5,
+        "is_available": true
+    },
+    {
+        "book_id": "1059",
+        "title": "The Hobbit",
+        "author": "J.R.R. Tolkien",
+        "category": "Literature",
+        "year": 1937,
+        "rating": 4.8,
+        "is_available": true
+    },
+    {
+        "book_id": "1060",
+        "title": "The Lord of the Rings",
+        "author": "J.R.R. Tolkien",
+        "category": "Literature",
+        "year": 1954,
+        "rating": 4.9,
+        "is_available": true
+    }
+]
